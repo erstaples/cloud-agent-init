@@ -1,6 +1,7 @@
 #!/bin/bash
 # Claude Code cloud environment setup script.
-# Paste into: claude.ai/code -> environment settings -> Setup script.
+# Fetched from main by the bootstrap setup script in README.md. This repo is
+# public: no secrets here, only in the environment variables below.
 #
 # Installs Tailscale (userspace networking, no TUN device needed) plus helpers
 # for the services cloud agents may use:
@@ -13,7 +14,8 @@
 # variables aren't set yet when this runs. The helpers join the tailnet lazily
 # on first use inside a session.
 #
-# Network access: "Limited" with these Allowed domains:
+# Network access: "Limited", "Allow package managers" checked (covers
+# raw.githubusercontent.com for the bootstrap), and these Allowed domains:
 #   tailscale.com
 #   *.tailscale.com
 #   api.linear.app
